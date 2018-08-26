@@ -24,6 +24,14 @@ Hilfreicher wären die Daten als Tabelle, damit man selber in Excel Auswertungen
 
 Die Webseite [unsere-gelder.de](https://unsere-gelder.de) versucht möglichst alle Daten eines Haushalts übersichtlich darzustellen und erforschbar machen. Die "Ein-Seiten" Webanwendung stellt die Ergebnisdaten aller Produkte eines Haushalts komprimiert dar. Die hierarchische Ordnung der Produkte dient der Navigation, so dass konkrete Produkte schnell gefunden werden können. Für ein Produkt wird die Ergebnisrechnung in gewohnter Struktur, aber in übersichtlicherer Erscheinung, dargestellt. Dies geht auch für die hierarchischen Zusammenfassungen von Produkten. Zu jeder Zahl im Haushalt kann die Zeitreihe grafisch eingeblendet werden, so dass die Zahl im historischen Kontext bewertet werden kann. Zusätzlich gibt es eine Rangliste der Produkte, die unterschiedlich sortiert werden kann, damit Ausreisser ins Auge springen. Ausserdem gibt es die Möglichkeit die Zahlen auf Einwohner umgerechnet anzuzeigen.
 
+### Geschichte
+
+Auf meinem privaten Wiki habe ich zur 1. Version dieser Software etwas geschrieben, dass ich hierherkopiert habe:
+
+* [Haushaltsvisualisierung](../Haushaltsvisualisierung) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushalt) vom 10.7.2015)  und 
+
+* [Haushaltsdaten] (../Haushaltsdaten) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushaltsdaten) vom 23.7.2015)
+
 ### Andere Ansätze
 
 * [offener Haushalt](https://offenerhaushalt.de/)
