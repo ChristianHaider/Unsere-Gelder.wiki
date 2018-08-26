@@ -104,9 +104,7 @@ Als Programmierer ist mir das letztere lieber, da einfacher, aber auch die ander
 
 ### Buchungen
 
-![Buchungen für Ergebisposten](../wikiresources/buchungen.png)
-
-{{:wiki:buchungen.png|Buchungen für Ergebnisposten}}
+![Buchungen für Ergebisposten](https://github.com/ChristianHaider/Unsere-Gelder/blob/master/wikiresources/buchungen.png)
 
 Im gedruckten Haushalt wird jeder Posten der Ergebnisrechnung in einer Zeile dargestellt. Im Beispiel ist das für der Posten 11:Personalaufwendungen die erste Zeile der Posten. Diese Zeile ist die Summe der nachfolgenden Buchungen. Diese haben jeweils ein Konto (mit Nummer und Name) und die Zeitreihe. Die Buchungen sind der echte Mehrwert der maschienenlesbaren Daten: sie können viel detaillierter sein als eine gedruckte Version.
 
