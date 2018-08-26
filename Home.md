@@ -1,6 +1,4 @@
-Welcome to the Unsere-Gelder wiki!
-
-# Unsere Gelder
+# Willkommen bei **Unsere Gelder**
 
 Visualisierung öffentlicher Haushalte auf der Webseite [unsere-gelder.de](https://unsere-gelder.de).
 
