@@ -30,7 +30,7 @@ Auf meinem privaten Wiki habe ich zur 1. Version dieser Software etwas geschrieb
 
 * [Haushaltsvisualisierung](../Haushaltsvisualisierung) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushalt) vom 10.7.2015)  und 
 
-* [Haushaltsdaten] (../Haushaltsdaten) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushaltsdaten) vom 23.7.2015)
+* [Haushaltsdaten](../Haushaltsdaten) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushaltsdaten) vom 23.7.2015)
 
 ### Andere Ansätze
 
