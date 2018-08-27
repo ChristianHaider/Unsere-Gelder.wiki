@@ -1,5 +1,3 @@
-# Haushaltsvisualisierung
-
 Ich versuche mir ein Bild des kommunalen Haushalts der Stadt Lübeck zu machen, um nachvollziehen zu können warum die Stadt so verschuldet ist und immer weiter Schulden macht. 
 
 Die Stadt Lübeck hat ihren Haushalt den Piraten vor Ort in maschinenlesbarer Form zur Verfügung gestellt. Mit der [Schatzkarte](http://schatzkarte-sh.de/Lübeck) werden die Daten kompakt und übersichtlich dargestellt.
