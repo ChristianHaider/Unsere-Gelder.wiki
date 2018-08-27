@@ -26,9 +26,11 @@ Die Webseite [unsere-gelder.de](https://unsere-gelder.de) versucht möglichst al
 
 ### Geschichte
 
-Auf meinem privaten Wiki habe ich zur 1. Version dieser Software etwas geschrieben, dass ich hierherkopiert habe:
+Auf meinem privaten [Blog](https://christianhaider.de/blog/) und [Wiki](https://christianhaider.de/dokuwiki/) habe ich zur 1. Version dieser Software etwas geschrieben, dass ich hierherkopiert habe:
 
-* [Haushaltsvisualisierung](./Haushaltsvisualisierung) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushalt) vom 10.7.2015)  und 
+* [Visualisierung des Lübecker Haushalts](./Visualisierung-des-Lübecker-Haushalts) ([Orginal](https://christianhaider.de/blog/?p=16) vom 21.2.2015)
+
+* [Haushaltsvisualisierung](./Haushaltsvisualisierung) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushalt) vom 10.7.2015)
 
 * [Haushaltsdaten](./Haushaltsdaten) ([Orginal](https://christianhaider.de/dokuwiki/doku.php?id=haushaltsdaten) vom 23.7.2015)
 
